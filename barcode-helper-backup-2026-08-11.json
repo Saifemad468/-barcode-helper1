@@ -1,0 +1,206 @@
+{
+  "sections": [
+    {
+      "id": "section-veg",
+      "name": "الخضار",
+      "order": 0
+    },
+    {
+      "id": "msmxb7f1rxxvhq",
+      "name": "مياه",
+      "order": 1
+    }
+  ],
+  "products": [
+    {
+      "id": "ca-003",
+      "name": "جزر لوكس وزن",
+      "code": "2301239000006",
+      "sectionId": "section-veg",
+      "price": 7.45,
+      "type": "weight",
+      "barcodeType": "CODE128",
+      "fav": false,
+      "isWeighted": true,
+      "weightLabel": "",
+      "saleMode": "weight",
+      "unitName": "قطعة",
+      "piecesPerCarton": null
+    },
+    {
+      "id": "ca-004",
+      "name": "M&B جزر وزن",
+      "code": "2302196000009",
+      "sectionId": "section-veg",
+      "price": 35,
+      "type": "weight",
+      "barcodeType": "CODE128",
+      "fav": false,
+      "isWeighted": true,
+      "weightLabel": "",
+      "saleMode": "weight",
+      "unitName": "قطعة",
+      "piecesPerCarton": null
+    },
+    {
+      "id": "ca-005",
+      "name": "M&B جزر احمر وزن",
+      "code": "2303073000006",
+      "sectionId": "section-veg",
+      "price": 21,
+      "type": "weight",
+      "barcodeType": "CODE128",
+      "fav": false,
+      "weightLabel": "",
+      "isWeighted": true,
+      "saleMode": "weight",
+      "unitName": "قطعة",
+      "piecesPerCarton": null
+    },
+    {
+      "id": "ca-006",
+      "name": "جزر وزن",
+      "code": "2303500000005",
+      "sectionId": "section-veg",
+      "price": 35,
+      "type": "weight",
+      "barcodeType": "CODE128",
+      "fav": false,
+      "weightLabel": "",
+      "isWeighted": true,
+      "saleMode": "weight",
+      "unitName": "قطعة",
+      "piecesPerCarton": null
+    },
+    {
+      "id": "ba-001",
+      "name": "بامية وزن M&B",
+      "code": "2302189000009",
+      "sectionId": "section-veg",
+      "price": 78,
+      "type": "weight",
+      "barcodeType": "CODE128",
+      "fav": false,
+      "isWeighted": true,
+      "weightLabel": "",
+      "saleMode": "weight",
+      "unitName": "قطعة",
+      "piecesPerCarton": null
+    },
+    {
+      "id": "msmxayks6wvcqs",
+      "name": "داسني جالون 19",
+      "code": "2012070000710",
+      "sectionId": "msmxb7f1rxxvhq",
+      "price": 115,
+      "type": "weight",
+      "barcodeType": "CODE128",
+      "fav": false,
+      "saleMode": "unit",
+      "isWeighted": false,
+      "unitName": "قطعة",
+      "piecesPerCarton": null
+    },
+    {
+      "id": "msofx059nw8nwr",
+      "name": "بصل أحمر وزن M&B",
+      "code": "2302192000003",
+      "sectionId": "section-veg",
+      "weightLabel": "",
+      "isWeighted": true,
+      "price": 28,
+      "barcodeType": "EAN8",
+      "fav": false,
+      "saleMode": "weight",
+      "unitName": "قطعة",
+      "piecesPerCarton": null
+    }
+  ],
+  "recent": [
+    "ba-001",
+    "msofx059nw8nwr",
+    "ca-003",
+    "ca-005",
+    "ca-004",
+    "ca-006",
+    "msmxayks6wvcqs",
+    "on-006"
+  ],
+  "orders": [
+    {
+      "id": "msoh75264p68pi",
+      "name": "أوردر 1",
+      "cashierNo": "",
+      "items": [],
+      "weights": {},
+      "prepared": false,
+      "status": "completed",
+      "createdAt": 1786441590366,
+      "itemWeights": {},
+      "seq": 1,
+      "completedAt": 1786442583214
+    },
+    {
+      "id": "msoh9z99podmwi",
+      "name": "طلب 2",
+      "cashierNo": "",
+      "items": [
+        "ba-001",
+        "msofx059nw8nwr",
+        "ca-003",
+        "ba-001",
+        "ba-001",
+        "ca-006",
+        "msmxayks6wvcqs"
+      ],
+      "weights": {
+        "ba-001": 10.6,
+        "msofx059nw8nwr": 2.5
+      },
+      "prepared": false,
+      "status": "completed",
+      "createdAt": 1786441722813,
+      "itemWeights": {
+        "0": 10.6,
+        "1": 2.5
+      },
+      "seq": 2,
+      "completedAt": 1786442580149
+    },
+    {
+      "id": "msohsljwt0fe4n",
+      "seq": 3,
+      "name": "طلب 1",
+      "cashierNo": "",
+      "items": [
+        "msofx059nw8nwr",
+        "ca-003"
+      ],
+      "weights": {
+        "ba-001": 5.6,
+        "msofx059nw8nwr": 1.5,
+        "ca-003": 1.9
+      },
+      "itemWeights": {
+        "0": 1.5,
+        "1": 1.9
+      },
+      "prepared": false,
+      "status": "open",
+      "createdAt": 1786442591516
+    }
+  ],
+  "activeOrderId": "msoh9z99podmwi",
+  "fulfill": {
+    "active": false,
+    "index": 0,
+    "weights": {}
+  },
+  "settings": {
+    "defaultBarcodeType": "EAN8",
+    "cleanedLegacySections": true
+  },
+  "searchHistory": [
+    "جز"
+  ]
+}
